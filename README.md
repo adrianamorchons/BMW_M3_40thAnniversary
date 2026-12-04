@@ -54,10 +54,12 @@ Todas las gráficas siguen una guía de estilo unificada basada en los colores o
 ## 📁 Estructura del Repositorio
 
 ```text
-├── evo_m3.ipynb       # Cuaderno Jupyter principal con código, gráficas y análisis
-├── m3_data.csv        # Dataset histórico limpio (1986–2024)
-└── README.md          # Documentación del proyecto
+├── evo_m3.ipynb          # Cuaderno Jupyter principal con código, gráficas y análisis
+├── SQL_queries.sql       # Script DDL/DML y consultas analíticas en PostgreSQL
+├── m3_data.csv           # Dataset histórico (1986–2024)
+└── README.md             # Documentación del proyecto
 ```
+
 
 ---
 
@@ -77,8 +79,4 @@ Todas las gráficas siguen una guía de estilo unificada basada en los colores o
    jupyter notebook evo_m3.ipynb
    ```
 
-├── evo_m3.ipynb          # Cuaderno Jupyter principal con código, gráficas y análisis
-├── SQL_queries.sql       # Script DDL/DML y consultas analíticas en PostgreSQL
-├── m3_data.csv           # Dataset histórico (1986–2024)
-└── README.md             # Documentación del proyecto
 
