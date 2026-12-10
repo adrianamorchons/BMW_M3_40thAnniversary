@@ -17,7 +17,7 @@ Proyecto de **Product Analytics**, modelado predictivo y visualización desarrol
 
 ## 💡 Principales Hallazgos de Negocio (*Key Insights*)
 
-1. **Punto de Inflexión hacia la *Premiumización* (2014 – 2026):** Durante casi tres décadas (1992–2014), la marca mantuvo el coste unitario por prestación (€/CV) por debajo del modelo original, entregando mayor valor técnico por euro invertido. La serie G80 rompe esta tendencia (+21,1 %), reflejando una estrategia deliberada de expansión de margen y reposicionamiento en el segmento de lujo.
+1. **Punto de Inflexión hacia la *Premiumización* (2014 – 2026):** Durante 22 años (1992–2014), la marca mantuvo el coste unitario por prestación (€/CV) por debajo del modelo original, entregando mayor valor técnico por euro invertido. La serie G80 rompe esta tendencia (+21,1 %), reflejando una estrategia deliberada de expansión de margen y reposicionamiento en el segmento de lujo.
 2. **Inversión de la Curva de Depreciación (*Re-commerce*):** El seguimiento de precios en el mercado secundario (2021–2026) demuestra una revalorización del **+88,9 %** en unidades estándar de primera generación (de **36.504 €** a **68.962 €**), superando en un **+66 %** su precio original de salida al mercado (41.529 €).
 3. **Estimación de Techo de Demanda (*Price Ceiling*):** El modelado mediante función logística (*curva en S*) proyecta que la disposición a pagar (*willingness to pay*) en el canal secundario alcanzará su zona de saturación y estabilidad alrededor de los **90.000 €** en el horizonte 2029–2030.
 
