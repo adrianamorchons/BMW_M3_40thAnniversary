@@ -94,3 +94,22 @@ Todas las visualizaciones aplican una guía de estilo corporativa consistente pa
    ```bash
    jupyter notebook evo_m3.ipynb
    ```
+## 📈 Análisis y Visualizaciones Incluidas (`evo_m3.ipynb`)
+
+1. **Roadmap de Producto (1986 – 2026):** Línea temporal a escala real con los hitos de lanzamiento, ciclos de renovación y actualizaciones de catálogo (*LCI*).
+   ![Roadmap de Producto](graphics/output1.png)
+
+2. **Evolución de Tarifa Base (PVP):** Crecimiento nominal de precios en el mercado español a lo largo de cuatro décadas, identificando saltos de escalón tarifario.
+   ![Evolución Precio Base PVP](graphics/output2.png)
+
+3. **Evolución de Especificaciones Técnicas:** Transición de arquitectura de producto a través de 6 generaciones (L4, L6 atmosférico, V8 y L6 biturbo).
+   ![Evolución Especificaciones Técnicas](graphics/output3.png)
+
+4. **Eficiencia Precio-Valor (€/CV):** Curva en forma de "U" que evalúa el equilibrio entre el incremento de prestaciones y el precio final al consumidor.
+   ![Eficiencia Precio-Valor](graphics/output4.png)
+
+5. **Dinámica de Mercado Secundario (*Re-commerce*, 2021 – 2026):** Evolución de cotizaciones de reventa del modelo E30 frente a su tarifa histórica de concesionario.
+   ![Dinámica Mercado Secundario](graphics/output5.png)
+
+6. **Simulación de Techo de Cotización (Modelo Logístico):** Proyección exploratoria mediante curva sigmoide para estimar el límite de apreciación del activo.
+   ![Simulación Techo de Cotización](graphics/output6.png)
