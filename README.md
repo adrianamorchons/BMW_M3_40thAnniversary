@@ -1,4 +1,4 @@
-# 🏁 BMW M3: 40 Años de Evolución (1986 – 2026)
+📈 **Estrategia de Pricing, Ciclo de Vida y Revalorización de Producto: Caso BMW M3 (1986 – 2026)**
 
 Proyecto de análisis de datos y visualización desarrollado en Python (`pandas`, `matplotlib` y `seaborn`) para conmemorar el **40 aniversario del BMW M3**. El estudio recorre cuatro décadas de evolución técnica, mecánica y comercial —desde el lanzamiento del E30 de homologación del Grupo A en 1986 hasta el actual G80 xDrive LCI—, incorporando además un análisis de su revalorización en el mercado de vehículos clásicos y una simulación de techo de cotización.
 
